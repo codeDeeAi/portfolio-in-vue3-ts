@@ -1,5 +1,5 @@
 import process from 'node:process';globalThis._importMeta_={url:import.meta.url,env:process.env};import { tmpdir } from 'node:os';
-import { defineEventHandler, handleCacheHeaders, splitCookiesString, createEvent, fetchWithEvent, isEvent, eventHandler, setHeaders, sendRedirect, proxyRequest, getRequestHeader, setResponseHeaders, setResponseStatus, send, getRequestHeaders, setResponseHeader, appendResponseHeader, getRequestURL, getResponseHeader, removeResponseHeader, createError, getQuery as getQuery$1, readBody, getResponseStatus, lazyEventHandler, useBase, createApp, createRouter as createRouter$1, toNodeListener, getRouterParam, getResponseStatusText } from 'file:///Users/adeolabada/Desktop/Work/portfolio-in-vue3-ts/node_modules/h3/dist/index.mjs';
+import { defineEventHandler, handleCacheHeaders, splitCookiesString, createEvent, fetchWithEvent, isEvent, eventHandler, setHeaders, sendRedirect, proxyRequest, getRequestHeader, setResponseHeaders, setResponseStatus, send, getRequestHeaders, setResponseHeader, appendResponseHeader, getRequestURL, getResponseHeader, removeResponseHeader, createError, getQuery as getQuery$1, readBody, createApp, createRouter as createRouter$1, toNodeListener, lazyEventHandler, getResponseStatus, getRouterParam, getResponseStatusText } from 'file:///Users/adeolabada/Desktop/Work/portfolio-in-vue3-ts/node_modules/h3/dist/index.mjs';
 import { Server } from 'node:http';
 import { resolve, dirname, join } from 'node:path';
 import nodeCrypto from 'node:crypto';
@@ -31,10 +31,9 @@ import { captureRawStackTrace, parseRawStackTrace } from 'file:///Users/adeolaba
 import { isVNode, isRef, toValue } from 'file:///Users/adeolabada/Desktop/Work/portfolio-in-vue3-ts/node_modules/vue/index.mjs';
 import { promises } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { dirname as dirname$1, resolve as resolve$1, isAbsolute } from 'file:///Users/adeolabada/Desktop/Work/portfolio-in-vue3-ts/node_modules/pathe/dist/index.mjs';
+import { dirname as dirname$1, resolve as resolve$1 } from 'file:///Users/adeolabada/Desktop/Work/portfolio-in-vue3-ts/node_modules/pathe/dist/index.mjs';
 import { createHead as createHead$1, propsToString, renderSSRHead } from 'file:///Users/adeolabada/Desktop/Work/portfolio-in-vue3-ts/node_modules/unhead/dist/server.mjs';
 import { walkResolver } from 'file:///Users/adeolabada/Desktop/Work/portfolio-in-vue3-ts/node_modules/unhead/dist/utils.mjs';
-import { ipxFSStorage, ipxHttpStorage, createIPX, createIPXH3Handler } from 'file:///Users/adeolabada/Desktop/Work/portfolio-in-vue3-ts/node_modules/ipx/dist/index.mjs';
 
 const serverAssets = [{"baseName":"server","dir":"/Users/adeolabada/Desktop/Work/portfolio-in-vue3-ts/server/assets"}];
 
@@ -647,21 +646,7 @@ const _inlineRuntimeConfig = {
       }
     }
   },
-  "public": {
-    "formspreeId": "mkokqrwo"
-  },
-  "ipx": {
-    "baseURL": "/_ipx",
-    "alias": {},
-    "fs": {
-      "dir": [
-        "/Users/adeolabada/Desktop/Work/portfolio-in-vue3-ts/public"
-      ]
-    },
-    "http": {
-      "domains": []
-    }
-  }
+  "public": {}
 };
 const envOptions = {
   prefix: "NITRO_",
@@ -1039,7 +1024,7 @@ const _G55f8RZ1pLCgSYaNZknkrvxenzHCx8cYYpMI2RpX1tg = (function(nitro) {
 
 const rootDir = "/Users/adeolabada/Desktop/Work/portfolio-in-vue3-ts";
 
-const appHead = {"meta":[{"charset":"utf-8"},{"name":"viewport","content":"width=device-width, initial-scale=1"},{"name":"description","content":"Senior Backend Engineer with 5+ years building scalable APIs, distributed systems, and high-performance backend infrastructure. Laravel · Node.js · TypeScript · Redis."},{"name":"author","content":"Adeola Bada"},{"name":"keywords","content":"Adeola Bada, Senior Backend Engineer, Laravel, Node.js, TypeScript, PHP, Redis, API, Nigeria"},{"property":"og:title","content":"Adeola Bada | Senior Backend Engineer"},{"property":"og:description","content":"Senior Backend Engineer with 5+ years building scalable APIs, distributed systems, and high-performance backend infrastructure."},{"property":"og:type","content":"website"},{"property":"og:url","content":"https://www.adeolabada.com"},{"property":"og:image","content":"https://www.adeolabada.com/images/1-rb.png"},{"name":"twitter:card","content":"summary_large_image"},{"name":"twitter:site","content":"@AdeolaBada1"},{"name":"twitter:creator","content":"@AdeolaBada1"},{"name":"twitter:title","content":"Adeola Bada | Senior Backend Engineer"},{"name":"twitter:description","content":"Senior Backend Engineer with 5+ years building scalable APIs and distributed systems."},{"name":"twitter:image","content":"https://www.adeolabada.com/images/1-rb.png"}],"link":[{"rel":"icon","type":"image/png","href":"/images/1-rb.png"},{"rel":"apple-touch-icon","href":"/images/1-rb.png"},{"rel":"canonical","href":"https://www.adeolabada.com"},{"rel":"preconnect","href":"https://fonts.googleapis.com"},{"rel":"preconnect","href":"https://fonts.gstatic.com","crossorigin":""},{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"}],"style":[],"script":[],"noscript":[],"htmlAttrs":{"lang":"en"},"title":"Adeola Bada | Senior Backend Engineer"};
+const appHead = {"meta":[{"charset":"utf-8"},{"name":"viewport","content":"width=device-width, initial-scale=1"},{"name":"description","content":"Senior Backend Engineer and Team Lead with 6+ years building payments, wallets, ledgers and AI assistants in Go, Laravel and Node.js."},{"name":"author","content":"Adeola Bada"},{"name":"keywords","content":"Adeola Bada, Senior Backend Engineer, Lead Engineer, Go, Golang, Laravel, Node.js, TypeScript, PHP, Vue, payments, wallets, API, Nigeria"},{"name":"color-scheme","content":"light dark"},{"property":"og:type","content":"website"},{"name":"twitter:site","content":"@AdeolaBada1"},{"name":"twitter:creator","content":"@AdeolaBada1"}],"link":[{"rel":"icon","type":"image/png","href":"/images/1-rb.png"},{"rel":"apple-touch-icon","href":"/images/1-rb.png"},{"rel":"canonical","href":"https://www.adeolabada.com"},{"rel":"preconnect","href":"https://fonts.googleapis.com"},{"rel":"preconnect","href":"https://fonts.gstatic.com","crossorigin":""},{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"}],"style":[],"script":[],"noscript":[],"htmlAttrs":{"lang":"en"},"title":"Adeola Bada | Senior Backend Engineer"};
 
 const appRootTag = "div";
 
@@ -1546,107 +1531,12 @@ async function getIslandContext(event) {
   return ctx;
 }
 
-function defineRenderHandler(render) {
-  const runtimeConfig = useRuntimeConfig();
-  return eventHandler(async (event) => {
-    const nitroApp = useNitroApp();
-    const ctx = { event, render, response: void 0 };
-    await nitroApp.hooks.callHook("render:before", ctx);
-    if (!ctx.response) {
-      if (event.path === `${runtimeConfig.app.baseURL}favicon.ico`) {
-        setResponseHeader(event, "Content-Type", "image/x-icon");
-        return send(
-          event,
-          "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
-        );
-      }
-      ctx.response = await ctx.render(event);
-      if (!ctx.response) {
-        const _currentStatus = getResponseStatus(event);
-        setResponseStatus(event, _currentStatus === 200 ? 500 : _currentStatus);
-        return send(
-          event,
-          "No response returned from render handler: " + event.path
-        );
-      }
-    }
-    await nitroApp.hooks.callHook("render:response", ctx.response, ctx);
-    if (ctx.response.headers) {
-      setResponseHeaders(event, ctx.response.headers);
-    }
-    if (ctx.response.statusCode || ctx.response.statusMessage) {
-      setResponseStatus(
-        event,
-        ctx.response.statusCode,
-        ctx.response.statusMessage
-      );
-    }
-    return ctx.response.body;
-  });
-}
-
-const scheduledTasks = false;
-
-const tasks = {
-  
-};
-
-const __runningTasks__ = {};
-async function runTask(name, {
-  payload = {},
-  context = {}
-} = {}) {
-  if (__runningTasks__[name]) {
-    return __runningTasks__[name];
-  }
-  if (!(name in tasks)) {
-    throw createError({
-      message: `Task \`${name}\` is not available!`,
-      statusCode: 404
-    });
-  }
-  if (!tasks[name].resolve) {
-    throw createError({
-      message: `Task \`${name}\` is not implemented!`,
-      statusCode: 501
-    });
-  }
-  const handler = await tasks[name].resolve();
-  const taskEvent = { name, payload, context };
-  __runningTasks__[name] = handler.run(taskEvent);
-  try {
-    const res = await __runningTasks__[name];
-    return res;
-  } finally {
-    delete __runningTasks__[name];
-  }
-}
-
-const _REMl5M = lazyEventHandler(() => {
-  const opts = useRuntimeConfig().ipx || {};
-  const fsDir = opts?.fs?.dir ? (Array.isArray(opts.fs.dir) ? opts.fs.dir : [opts.fs.dir]).map((dir) => isAbsolute(dir) ? dir : fileURLToPath(new URL(dir, import.meta.url))) : void 0;
-  const fsStorage = opts.fs?.dir ? ipxFSStorage({ ...opts.fs, dir: fsDir }) : void 0;
-  const httpStorage = opts.http?.domains ? ipxHttpStorage({ ...opts.http }) : void 0;
-  if (!fsStorage && !httpStorage) {
-    throw new Error("IPX storage is not configured!");
-  }
-  const ipxOptions = {
-    ...opts,
-    storage: fsStorage || httpStorage,
-    httpStorage
-  };
-  const ipx = createIPX(ipxOptions);
-  const ipxHandler = createIPXH3Handler(ipx);
-  return useBase(opts.baseURL, ipxHandler);
-});
-
 const _lazy_1o2zA7 = () => Promise.resolve().then(function () { return renderer$1; });
 
 const handlers = [
   { route: '', handler: _AD6UA5, lazy: false, middleware: true, method: undefined },
   { route: '/__nuxt_error', handler: _lazy_1o2zA7, lazy: true, middleware: false, method: undefined },
   { route: '/__nuxt_island/**', handler: _SxA8c9, lazy: false, middleware: false, method: undefined },
-  { route: '/_ipx/**', handler: _REMl5M, lazy: false, middleware: false, method: undefined },
   { route: '/**', handler: _lazy_1o2zA7, lazy: true, middleware: false, method: undefined }
 ];
 
@@ -1787,6 +1677,82 @@ function useNitroApp() {
   return nitroApp$1;
 }
 runNitroPlugins(nitroApp$1);
+
+function defineRenderHandler(render) {
+  const runtimeConfig = useRuntimeConfig();
+  return eventHandler(async (event) => {
+    const nitroApp = useNitroApp();
+    const ctx = { event, render, response: void 0 };
+    await nitroApp.hooks.callHook("render:before", ctx);
+    if (!ctx.response) {
+      if (event.path === `${runtimeConfig.app.baseURL}favicon.ico`) {
+        setResponseHeader(event, "Content-Type", "image/x-icon");
+        return send(
+          event,
+          "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+        );
+      }
+      ctx.response = await ctx.render(event);
+      if (!ctx.response) {
+        const _currentStatus = getResponseStatus(event);
+        setResponseStatus(event, _currentStatus === 200 ? 500 : _currentStatus);
+        return send(
+          event,
+          "No response returned from render handler: " + event.path
+        );
+      }
+    }
+    await nitroApp.hooks.callHook("render:response", ctx.response, ctx);
+    if (ctx.response.headers) {
+      setResponseHeaders(event, ctx.response.headers);
+    }
+    if (ctx.response.statusCode || ctx.response.statusMessage) {
+      setResponseStatus(
+        event,
+        ctx.response.statusCode,
+        ctx.response.statusMessage
+      );
+    }
+    return ctx.response.body;
+  });
+}
+
+const scheduledTasks = false;
+
+const tasks = {
+  
+};
+
+const __runningTasks__ = {};
+async function runTask(name, {
+  payload = {},
+  context = {}
+} = {}) {
+  if (__runningTasks__[name]) {
+    return __runningTasks__[name];
+  }
+  if (!(name in tasks)) {
+    throw createError({
+      message: `Task \`${name}\` is not available!`,
+      statusCode: 404
+    });
+  }
+  if (!tasks[name].resolve) {
+    throw createError({
+      message: `Task \`${name}\` is not implemented!`,
+      statusCode: 501
+    });
+  }
+  const handler = await tasks[name].resolve();
+  const taskEvent = { name, payload, context };
+  __runningTasks__[name] = handler.run(taskEvent);
+  try {
+    const res = await __runningTasks__[name];
+    return res;
+  } finally {
+    delete __runningTasks__[name];
+  }
+}
 
 if (!globalThis.crypto) {
   globalThis.crypto = nodeCrypto;

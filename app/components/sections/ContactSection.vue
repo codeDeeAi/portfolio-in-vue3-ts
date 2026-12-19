@@ -18,7 +18,7 @@ function selectEmail() {
 async function copyEmail() {
   try {
     await navigator.clipboard.writeText(personal.email)
-    buttonText.value = 'Copied'
+    buttonText.value = '200 OK · copied'
     setTimeout(() => (buttonText.value = 'Copy email'), 1600)
   } catch {
     selectEmail()

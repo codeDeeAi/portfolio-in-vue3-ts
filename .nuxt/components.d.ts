@@ -14,20 +14,25 @@ type LazyComponent<T> = (T & DefineComponent<HydrationStrategies, {}, {}, {}, {}
 interface _GlobalComponents {
       'AppFooter': typeof import("../app/components/layout/AppFooter.vue")['default']
     'AppHeader': typeof import("../app/components/layout/AppHeader.vue")['default']
-    'ThemePrompt': typeof import("../app/components/layout/ThemePrompt.vue")['default']
-    'AboutSection': typeof import("../app/components/sections/AboutSection.vue")['default']
+    'FirstVisitBar': typeof import("../app/components/layout/FirstVisitBar.vue")['default']
+    'MetroHeader': typeof import("../app/components/metro/MetroHeader.vue")['default']
+    'MetroMap': typeof import("../app/components/metro/MetroMap.vue")['default']
+    'SplitFlap': typeof import("../app/components/metro/SplitFlap.vue")['default']
     'ContactSection': typeof import("../app/components/sections/ContactSection.vue")['default']
+    'EarlierWorkSection': typeof import("../app/components/sections/EarlierWorkSection.vue")['default']
     'ExperienceSection': typeof import("../app/components/sections/ExperienceSection.vue")['default']
     'HeroSection': typeof import("../app/components/sections/HeroSection.vue")['default']
-    'ProjectsSection': typeof import("../app/components/sections/ProjectsSection.vue")['default']
-    'SpeakingSection': typeof import("../app/components/sections/SpeakingSection.vue")['default']
-    'TechStackSection': typeof import("../app/components/sections/TechStackSection.vue")['default']
-    'DarkModeToggle': typeof import("../app/components/ui/DarkModeToggle.vue")['default']
-    'ProjectCard': typeof import("../app/components/ui/ProjectCard.vue")['default']
-    'SectionHeading': typeof import("../app/components/ui/SectionHeading.vue")['default']
-    'TechBadge': typeof import("../app/components/ui/TechBadge.vue")['default']
-    'ThemeToggle': typeof import("../app/components/ui/ThemeToggle.vue")['default']
-    'TimelineItem': typeof import("../app/components/ui/TimelineItem.vue")['default']
+    'NowSection': typeof import("../app/components/sections/NowSection.vue")['default']
+    'ProductsSection': typeof import("../app/components/sections/ProductsSection.vue")['default']
+    'StackSection': typeof import("../app/components/sections/StackSection.vue")['default']
+    'WorkSection': typeof import("../app/components/sections/WorkSection.vue")['default']
+    'CaseRows': typeof import("../app/components/ui/CaseRows.vue")['default']
+    'CaseStudyCard': typeof import("../app/components/ui/CaseStudyCard.vue")['default']
+    'CountUp': typeof import("../app/components/ui/CountUp.vue")['default']
+    'ExternalLink': typeof import("../app/components/ui/ExternalLink.vue")['default']
+    'HeroGraph': typeof import("../app/components/ui/HeroGraph.vue")['default']
+    'NimiDiagram': typeof import("../app/components/ui/NimiDiagram.vue")['default']
+    'SectionHead': typeof import("../app/components/ui/SectionHead.vue")['default']
     'NuxtWelcome': typeof import("../node_modules/nuxt/dist/app/components/welcome.vue")['default']
     'NuxtLayout': typeof import("../node_modules/nuxt/dist/app/components/nuxt-layout")['default']
     'NuxtErrorBoundary': typeof import("../node_modules/nuxt/dist/app/components/nuxt-error-boundary.vue")['default']
@@ -38,8 +43,8 @@ interface _GlobalComponents {
     'NuxtLoadingIndicator': typeof import("../node_modules/nuxt/dist/app/components/nuxt-loading-indicator")['default']
     'NuxtTime': typeof import("../node_modules/nuxt/dist/app/components/nuxt-time.vue")['default']
     'NuxtRouteAnnouncer': typeof import("../node_modules/nuxt/dist/app/components/nuxt-route-announcer")['default']
-    'NuxtImg': typeof import("../node_modules/@nuxt/image/dist/runtime/components/NuxtImg.vue")['default']
-    'NuxtPicture': typeof import("../node_modules/@nuxt/image/dist/runtime/components/NuxtPicture.vue")['default']
+    'NuxtImg': typeof import("../node_modules/nuxt/dist/app/components/nuxt-stubs")['NuxtImg']
+    'NuxtPicture': typeof import("../node_modules/nuxt/dist/app/components/nuxt-stubs")['NuxtPicture']
     'NuxtPage': typeof import("../node_modules/nuxt/dist/pages/runtime/page")['default']
     'NoScript': typeof import("../node_modules/nuxt/dist/head/runtime/components")['NoScript']
     'Link': typeof import("../node_modules/nuxt/dist/head/runtime/components")['Link']
@@ -54,20 +59,25 @@ interface _GlobalComponents {
     'NuxtRouteAnnouncer': typeof import("../node_modules/nuxt/dist/app/components/server-placeholder")['default']
       'LazyAppFooter': LazyComponent<typeof import("../app/components/layout/AppFooter.vue")['default']>
     'LazyAppHeader': LazyComponent<typeof import("../app/components/layout/AppHeader.vue")['default']>
-    'LazyThemePrompt': LazyComponent<typeof import("../app/components/layout/ThemePrompt.vue")['default']>
-    'LazyAboutSection': LazyComponent<typeof import("../app/components/sections/AboutSection.vue")['default']>
+    'LazyFirstVisitBar': LazyComponent<typeof import("../app/components/layout/FirstVisitBar.vue")['default']>
+    'LazyMetroHeader': LazyComponent<typeof import("../app/components/metro/MetroHeader.vue")['default']>
+    'LazyMetroMap': LazyComponent<typeof import("../app/components/metro/MetroMap.vue")['default']>
+    'LazySplitFlap': LazyComponent<typeof import("../app/components/metro/SplitFlap.vue")['default']>
     'LazyContactSection': LazyComponent<typeof import("../app/components/sections/ContactSection.vue")['default']>
+    'LazyEarlierWorkSection': LazyComponent<typeof import("../app/components/sections/EarlierWorkSection.vue")['default']>
     'LazyExperienceSection': LazyComponent<typeof import("../app/components/sections/ExperienceSection.vue")['default']>
     'LazyHeroSection': LazyComponent<typeof import("../app/components/sections/HeroSection.vue")['default']>
-    'LazyProjectsSection': LazyComponent<typeof import("../app/components/sections/ProjectsSection.vue")['default']>
-    'LazySpeakingSection': LazyComponent<typeof import("../app/components/sections/SpeakingSection.vue")['default']>
-    'LazyTechStackSection': LazyComponent<typeof import("../app/components/sections/TechStackSection.vue")['default']>
-    'LazyDarkModeToggle': LazyComponent<typeof import("../app/components/ui/DarkModeToggle.vue")['default']>
-    'LazyProjectCard': LazyComponent<typeof import("../app/components/ui/ProjectCard.vue")['default']>
-    'LazySectionHeading': LazyComponent<typeof import("../app/components/ui/SectionHeading.vue")['default']>
-    'LazyTechBadge': LazyComponent<typeof import("../app/components/ui/TechBadge.vue")['default']>
-    'LazyThemeToggle': LazyComponent<typeof import("../app/components/ui/ThemeToggle.vue")['default']>
-    'LazyTimelineItem': LazyComponent<typeof import("../app/components/ui/TimelineItem.vue")['default']>
+    'LazyNowSection': LazyComponent<typeof import("../app/components/sections/NowSection.vue")['default']>
+    'LazyProductsSection': LazyComponent<typeof import("../app/components/sections/ProductsSection.vue")['default']>
+    'LazyStackSection': LazyComponent<typeof import("../app/components/sections/StackSection.vue")['default']>
+    'LazyWorkSection': LazyComponent<typeof import("../app/components/sections/WorkSection.vue")['default']>
+    'LazyCaseRows': LazyComponent<typeof import("../app/components/ui/CaseRows.vue")['default']>
+    'LazyCaseStudyCard': LazyComponent<typeof import("../app/components/ui/CaseStudyCard.vue")['default']>
+    'LazyCountUp': LazyComponent<typeof import("../app/components/ui/CountUp.vue")['default']>
+    'LazyExternalLink': LazyComponent<typeof import("../app/components/ui/ExternalLink.vue")['default']>
+    'LazyHeroGraph': LazyComponent<typeof import("../app/components/ui/HeroGraph.vue")['default']>
+    'LazyNimiDiagram': LazyComponent<typeof import("../app/components/ui/NimiDiagram.vue")['default']>
+    'LazySectionHead': LazyComponent<typeof import("../app/components/ui/SectionHead.vue")['default']>
     'LazyNuxtWelcome': LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/welcome.vue")['default']>
     'LazyNuxtLayout': LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-layout")['default']>
     'LazyNuxtErrorBoundary': LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-error-boundary.vue")['default']>
@@ -78,8 +88,8 @@ interface _GlobalComponents {
     'LazyNuxtLoadingIndicator': LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-loading-indicator")['default']>
     'LazyNuxtTime': LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-time.vue")['default']>
     'LazyNuxtRouteAnnouncer': LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-route-announcer")['default']>
-    'LazyNuxtImg': LazyComponent<typeof import("../node_modules/@nuxt/image/dist/runtime/components/NuxtImg.vue")['default']>
-    'LazyNuxtPicture': LazyComponent<typeof import("../node_modules/@nuxt/image/dist/runtime/components/NuxtPicture.vue")['default']>
+    'LazyNuxtImg': LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-stubs")['NuxtImg']>
+    'LazyNuxtPicture': LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-stubs")['NuxtPicture']>
     'LazyNuxtPage': LazyComponent<typeof import("../node_modules/nuxt/dist/pages/runtime/page")['default']>
     'LazyNoScript': LazyComponent<typeof import("../node_modules/nuxt/dist/head/runtime/components")['NoScript']>
     'LazyLink': LazyComponent<typeof import("../node_modules/nuxt/dist/head/runtime/components")['Link']>
@@ -100,20 +110,25 @@ declare module 'vue' {
 
 export const AppFooter: typeof import("../app/components/layout/AppFooter.vue")['default']
 export const AppHeader: typeof import("../app/components/layout/AppHeader.vue")['default']
-export const ThemePrompt: typeof import("../app/components/layout/ThemePrompt.vue")['default']
-export const AboutSection: typeof import("../app/components/sections/AboutSection.vue")['default']
+export const FirstVisitBar: typeof import("../app/components/layout/FirstVisitBar.vue")['default']
+export const MetroHeader: typeof import("../app/components/metro/MetroHeader.vue")['default']
+export const MetroMap: typeof import("../app/components/metro/MetroMap.vue")['default']
+export const SplitFlap: typeof import("../app/components/metro/SplitFlap.vue")['default']
 export const ContactSection: typeof import("../app/components/sections/ContactSection.vue")['default']
+export const EarlierWorkSection: typeof import("../app/components/sections/EarlierWorkSection.vue")['default']
 export const ExperienceSection: typeof import("../app/components/sections/ExperienceSection.vue")['default']
 export const HeroSection: typeof import("../app/components/sections/HeroSection.vue")['default']
-export const ProjectsSection: typeof import("../app/components/sections/ProjectsSection.vue")['default']
-export const SpeakingSection: typeof import("../app/components/sections/SpeakingSection.vue")['default']
-export const TechStackSection: typeof import("../app/components/sections/TechStackSection.vue")['default']
-export const DarkModeToggle: typeof import("../app/components/ui/DarkModeToggle.vue")['default']
-export const ProjectCard: typeof import("../app/components/ui/ProjectCard.vue")['default']
-export const SectionHeading: typeof import("../app/components/ui/SectionHeading.vue")['default']
-export const TechBadge: typeof import("../app/components/ui/TechBadge.vue")['default']
-export const ThemeToggle: typeof import("../app/components/ui/ThemeToggle.vue")['default']
-export const TimelineItem: typeof import("../app/components/ui/TimelineItem.vue")['default']
+export const NowSection: typeof import("../app/components/sections/NowSection.vue")['default']
+export const ProductsSection: typeof import("../app/components/sections/ProductsSection.vue")['default']
+export const StackSection: typeof import("../app/components/sections/StackSection.vue")['default']
+export const WorkSection: typeof import("../app/components/sections/WorkSection.vue")['default']
+export const CaseRows: typeof import("../app/components/ui/CaseRows.vue")['default']
+export const CaseStudyCard: typeof import("../app/components/ui/CaseStudyCard.vue")['default']
+export const CountUp: typeof import("../app/components/ui/CountUp.vue")['default']
+export const ExternalLink: typeof import("../app/components/ui/ExternalLink.vue")['default']
+export const HeroGraph: typeof import("../app/components/ui/HeroGraph.vue")['default']
+export const NimiDiagram: typeof import("../app/components/ui/NimiDiagram.vue")['default']
+export const SectionHead: typeof import("../app/components/ui/SectionHead.vue")['default']
 export const NuxtWelcome: typeof import("../node_modules/nuxt/dist/app/components/welcome.vue")['default']
 export const NuxtLayout: typeof import("../node_modules/nuxt/dist/app/components/nuxt-layout")['default']
 export const NuxtErrorBoundary: typeof import("../node_modules/nuxt/dist/app/components/nuxt-error-boundary.vue")['default']
@@ -124,8 +139,8 @@ export const NuxtLink: typeof import("../node_modules/nuxt/dist/app/components/n
 export const NuxtLoadingIndicator: typeof import("../node_modules/nuxt/dist/app/components/nuxt-loading-indicator")['default']
 export const NuxtTime: typeof import("../node_modules/nuxt/dist/app/components/nuxt-time.vue")['default']
 export const NuxtRouteAnnouncer: typeof import("../node_modules/nuxt/dist/app/components/nuxt-route-announcer")['default']
-export const NuxtImg: typeof import("../node_modules/@nuxt/image/dist/runtime/components/NuxtImg.vue")['default']
-export const NuxtPicture: typeof import("../node_modules/@nuxt/image/dist/runtime/components/NuxtPicture.vue")['default']
+export const NuxtImg: typeof import("../node_modules/nuxt/dist/app/components/nuxt-stubs")['NuxtImg']
+export const NuxtPicture: typeof import("../node_modules/nuxt/dist/app/components/nuxt-stubs")['NuxtPicture']
 export const NuxtPage: typeof import("../node_modules/nuxt/dist/pages/runtime/page")['default']
 export const NoScript: typeof import("../node_modules/nuxt/dist/head/runtime/components")['NoScript']
 export const Link: typeof import("../node_modules/nuxt/dist/head/runtime/components")['Link']
@@ -140,20 +155,25 @@ export const NuxtIsland: typeof import("../node_modules/nuxt/dist/app/components
 export const NuxtRouteAnnouncer: typeof import("../node_modules/nuxt/dist/app/components/server-placeholder")['default']
 export const LazyAppFooter: LazyComponent<typeof import("../app/components/layout/AppFooter.vue")['default']>
 export const LazyAppHeader: LazyComponent<typeof import("../app/components/layout/AppHeader.vue")['default']>
-export const LazyThemePrompt: LazyComponent<typeof import("../app/components/layout/ThemePrompt.vue")['default']>
-export const LazyAboutSection: LazyComponent<typeof import("../app/components/sections/AboutSection.vue")['default']>
+export const LazyFirstVisitBar: LazyComponent<typeof import("../app/components/layout/FirstVisitBar.vue")['default']>
+export const LazyMetroHeader: LazyComponent<typeof import("../app/components/metro/MetroHeader.vue")['default']>
+export const LazyMetroMap: LazyComponent<typeof import("../app/components/metro/MetroMap.vue")['default']>
+export const LazySplitFlap: LazyComponent<typeof import("../app/components/metro/SplitFlap.vue")['default']>
 export const LazyContactSection: LazyComponent<typeof import("../app/components/sections/ContactSection.vue")['default']>
+export const LazyEarlierWorkSection: LazyComponent<typeof import("../app/components/sections/EarlierWorkSection.vue")['default']>
 export const LazyExperienceSection: LazyComponent<typeof import("../app/components/sections/ExperienceSection.vue")['default']>
 export const LazyHeroSection: LazyComponent<typeof import("../app/components/sections/HeroSection.vue")['default']>
-export const LazyProjectsSection: LazyComponent<typeof import("../app/components/sections/ProjectsSection.vue")['default']>
-export const LazySpeakingSection: LazyComponent<typeof import("../app/components/sections/SpeakingSection.vue")['default']>
-export const LazyTechStackSection: LazyComponent<typeof import("../app/components/sections/TechStackSection.vue")['default']>
-export const LazyDarkModeToggle: LazyComponent<typeof import("../app/components/ui/DarkModeToggle.vue")['default']>
-export const LazyProjectCard: LazyComponent<typeof import("../app/components/ui/ProjectCard.vue")['default']>
-export const LazySectionHeading: LazyComponent<typeof import("../app/components/ui/SectionHeading.vue")['default']>
-export const LazyTechBadge: LazyComponent<typeof import("../app/components/ui/TechBadge.vue")['default']>
-export const LazyThemeToggle: LazyComponent<typeof import("../app/components/ui/ThemeToggle.vue")['default']>
-export const LazyTimelineItem: LazyComponent<typeof import("../app/components/ui/TimelineItem.vue")['default']>
+export const LazyNowSection: LazyComponent<typeof import("../app/components/sections/NowSection.vue")['default']>
+export const LazyProductsSection: LazyComponent<typeof import("../app/components/sections/ProductsSection.vue")['default']>
+export const LazyStackSection: LazyComponent<typeof import("../app/components/sections/StackSection.vue")['default']>
+export const LazyWorkSection: LazyComponent<typeof import("../app/components/sections/WorkSection.vue")['default']>
+export const LazyCaseRows: LazyComponent<typeof import("../app/components/ui/CaseRows.vue")['default']>
+export const LazyCaseStudyCard: LazyComponent<typeof import("../app/components/ui/CaseStudyCard.vue")['default']>
+export const LazyCountUp: LazyComponent<typeof import("../app/components/ui/CountUp.vue")['default']>
+export const LazyExternalLink: LazyComponent<typeof import("../app/components/ui/ExternalLink.vue")['default']>
+export const LazyHeroGraph: LazyComponent<typeof import("../app/components/ui/HeroGraph.vue")['default']>
+export const LazyNimiDiagram: LazyComponent<typeof import("../app/components/ui/NimiDiagram.vue")['default']>
+export const LazySectionHead: LazyComponent<typeof import("../app/components/ui/SectionHead.vue")['default']>
 export const LazyNuxtWelcome: LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/welcome.vue")['default']>
 export const LazyNuxtLayout: LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-layout")['default']>
 export const LazyNuxtErrorBoundary: LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-error-boundary.vue")['default']>
@@ -164,8 +184,8 @@ export const LazyNuxtLink: LazyComponent<typeof import("../node_modules/nuxt/dis
 export const LazyNuxtLoadingIndicator: LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-loading-indicator")['default']>
 export const LazyNuxtTime: LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-time.vue")['default']>
 export const LazyNuxtRouteAnnouncer: LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-route-announcer")['default']>
-export const LazyNuxtImg: LazyComponent<typeof import("../node_modules/@nuxt/image/dist/runtime/components/NuxtImg.vue")['default']>
-export const LazyNuxtPicture: LazyComponent<typeof import("../node_modules/@nuxt/image/dist/runtime/components/NuxtPicture.vue")['default']>
+export const LazyNuxtImg: LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-stubs")['NuxtImg']>
+export const LazyNuxtPicture: LazyComponent<typeof import("../node_modules/nuxt/dist/app/components/nuxt-stubs")['NuxtPicture']>
 export const LazyNuxtPage: LazyComponent<typeof import("../node_modules/nuxt/dist/pages/runtime/page")['default']>
 export const LazyNoScript: LazyComponent<typeof import("../node_modules/nuxt/dist/head/runtime/components")['NoScript']>
 export const LazyLink: LazyComponent<typeof import("../node_modules/nuxt/dist/head/runtime/components")['Link']>

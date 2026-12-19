@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { experiences } from '~/data/experience'
 import { speakingEngagements } from '~/data/speaking'
+import { personal } from '~/data/personal'
 </script>
 
 <template>
@@ -21,6 +22,11 @@ import { speakingEngagements } from '~/data/speaking'
         </tbody>
       </table>
     </div>
+    <p class="edu">
+      <span class="label">Education</span>
+      <span><b>{{ personal.degree.title }}</b>, {{ personal.degree.school }}, {{ personal.degree.year }}</span>
+      <span class="pill">{{ personal.degree.grade }}</span>
+    </p>
     <p v-for="talk in speakingEngagements" :key="talk.id" class="sub">
       Speaking: "{{ talk.topic }}", {{ talk.organisation }}, {{ talk.location.split(',')[0] }}, {{ talk.date }}.
       <ExternalLink v-if="talk.recordingUrl" :href="talk.recordingUrl">Recording</ExternalLink>

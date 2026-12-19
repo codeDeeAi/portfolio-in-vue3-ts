@@ -17,7 +17,8 @@ export const personal = {
   resumeUrl:
     'https://docs.google.com/document/d/1okaqsmiuCgyqf4zxqJ1wNJG4i71-njDJLHzOD_70N4E/edit?usp=sharing',
   photo: '/images/1-rb.png',
-  education: 'MSc Information Technology · Miva Open University (finishing)',
+  education: 'MSc Information Technology · Miva Open University · CGPA 4.94/5',
+  degree: { title: 'MSc Information Technology', school: 'Miva Open University', year: '2026', grade: 'CGPA 4.94 / 5' },
   contact: {
     title: 'Need a backend that holds the load?',
     text: "I take on a few backend contracts a year and I'm happy to talk about lead roles. I reply within two working days.",

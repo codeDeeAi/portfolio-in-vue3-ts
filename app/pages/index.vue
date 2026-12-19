@@ -48,7 +48,7 @@ useHead({
               'Go', 'PHP', 'Laravel', 'Node.js', 'TypeScript', 'Vue.js', 'PostgreSQL', 'MySQL', 'Redis',
               'Payments', 'Double-entry ledgers', 'REST APIs', 'AI assistants', 'GDPR', 'NDPA',
             ],
-            alumniOf: { '@type': 'CollegeOrUniversity', name: 'Federal University Oye Ekiti' },
+            alumniOf: { '@type': 'CollegeOrUniversity', name: 'Miva Open University' },
           },
         ],
       }),
@@ -60,6 +60,7 @@ useHead({
 <template>
   <div>
     <AppHeader />
+    <FirstVisitBar />
     <main class="wrap">
       <HeroSection />
       <NowSection />

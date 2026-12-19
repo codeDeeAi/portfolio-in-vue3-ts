@@ -1,3 +1,6 @@
+import { caseStudies } from './app/data/caseStudies'
+import { stations } from './app/data/metro'
+
 const description =
   'Senior Backend Engineer and Team Lead with 6+ years building payments, wallets, ledgers and AI assistants in Go, Laravel and Node.js.'
 
@@ -56,8 +59,17 @@ export default defineNuxtConfig({
 
   nitro: {
     prerender: {
-      routes: ['/'],
+      routes: [
+        '/', '/views', '/metro', '/metro/ride', '/terminal',
+        ...caseStudies.map((c) => `/work/${c.id}`),
+        ...stations.map((s) => `/metro/${s.slug}`),
+      ],
     },
+  },
+
+  experimental: {
+    // Smooth shared-element transitions between a case-study card and its page.
+    viewTransition: true,
   },
 
   typescript: {
